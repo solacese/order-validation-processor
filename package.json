@@ -21,6 +21,6 @@
   "dependencies": {
     "core-js": "^3.6.4",
     "regenerator-runtime": "^0.13.3",
-    "solclientjs": "^10.7.0"
+    "solclientjs": "^10.18.3"
   }
 }
